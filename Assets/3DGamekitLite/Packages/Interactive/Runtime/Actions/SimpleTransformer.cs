@@ -1,5 +1,7 @@
 using UnityEngine;
-
+using FMOD.Studio;
+using FMODUnity;
+    
 namespace Gamekit3D.GameCommands
 {
     public abstract class SimpleTransformer : GameCommandHandler
@@ -27,7 +29,21 @@ namespace Gamekit3D.GameCommands
         float direction = 1f;
 
         protected Platform m_Platform;
-        
+        private EventInstance eventInstance;
+        public InteractableAudio interactablesAudio;
+
+        private void Update()
+        {
+            if (interactablesAudio != null && Input.GetKeyDown(KeyCode.Alpha0))
+            {
+                eventInstance = interactablesAudio.DoorOpenPlay(eventInstance, gameObject);
+            }    
+            
+            if (interactablesAudio != null && Input.GetKeyDown(KeyCode.Alpha1))
+            {
+                interactablesAudio.DoorClose(eventInstance);
+            }
+        }
 
         protected override void Awake()
         {
