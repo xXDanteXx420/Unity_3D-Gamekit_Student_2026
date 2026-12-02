@@ -34,15 +34,6 @@ namespace Gamekit3D.GameCommands
 
         private void Update()
         {
-            if (interactablesAudio != null && Input.GetKeyDown(KeyCode.Alpha0))
-            {
-                eventInstance = interactablesAudio.DoorOpenPlay(eventInstance, gameObject);
-            }    
-            
-            if (interactablesAudio != null && Input.GetKeyDown(KeyCode.Alpha1))
-            {
-                interactablesAudio.DoorClose(eventInstance);
-            }
         }
 
         protected override void Awake()
@@ -57,6 +48,10 @@ namespace Gamekit3D.GameCommands
             activate = true;
             if (OnStartCommand != null) OnStartCommand.Send();
             Debug.Log(message:"door open!");
+            if (interactablesAudio != null)
+            {
+                eventInstance = interactablesAudio.DoorOpenPlay(eventInstance, gameObject);
+            }    
         }
 
         public void FixedUpdate()
@@ -104,6 +99,10 @@ namespace Gamekit3D.GameCommands
                 if (OnStopCommand != null) OnStopCommand.Send();
                 direction *= -1;
                 Debug.Log(message:"animation ended");
+                if (interactablesAudio != null)
+                {
+                    interactablesAudio.DoorClose(eventInstance);
+                }
             }
         }
     }
