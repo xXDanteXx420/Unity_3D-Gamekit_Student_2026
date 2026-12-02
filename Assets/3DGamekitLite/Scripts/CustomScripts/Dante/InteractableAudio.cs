@@ -11,7 +11,7 @@ public class InteractableAudio : ScriptableObject
     //Declares a method that should play the pickupHealth sound without any 3D-positioning.
     public void PickupHealthPlay()
     {
-        RuntimeManager .PlayOneShot(pickupHealthAudio);
+        RuntimeManager.PlayOneShot(pickupHealthAudio);
     }
     //Declares a method that should play the boxDestroyAudio with 3D-Positioning by referencing a Transform position.
     public void BoxDestroyPlay(Transform objectTransform)

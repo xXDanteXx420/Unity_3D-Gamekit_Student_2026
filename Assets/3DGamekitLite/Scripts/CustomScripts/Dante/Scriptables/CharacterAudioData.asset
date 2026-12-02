@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40f9fe4ac4b2f84589f8fdc662fca29, type: 3}
+  m_Name: CharacterAudioData
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterAudioData
+  attackMeleeAudio:
+    Guid:
+      Data1: -807734493
+      Data2: 1122846392
+      Data3: 623351945
+      Data4: 376317749
+    Path: event:/Avatar/Avatar_Attack_Melee_01
+  takeDamageAudio:
+    Guid:
+      Data1: -1717976806
+      Data2: 1187214236
+      Data3: 642230924
+      Data4: 924119677
+    Path: event:/Avatar/Avatar_Take_Damage_01
+  jumpAudio:
+    Guid:
+      Data1: 1633672709
+      Data2: 1277716749
+      Data3: 542211477
+      Data4: -1536219550
+    Path: event:/Avatar/Avatar_Jump_01
+  landAudio:
+    Guid:
+      Data1: -2046124978
+      Data2: 1209917492
+      Data3: -1263840113
+      Data4: -863155
+    Path: event:/Avatar/Avatar_Land_01
+  respawnAudio:
+    Guid:
+      Data1: 201885228
+      Data2: 1220351337
+      Data3: -246450274
+      Data4: -1391651486
+    Path: event:/Avatar/Avatar_Respawn_01

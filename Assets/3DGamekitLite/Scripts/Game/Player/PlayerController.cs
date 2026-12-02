@@ -26,6 +26,7 @@ namespace Gamekit3D
         public MeleeWeapon meleeWeapon;                  // Reference used to (de)activate the staff when attacking. 
         public GameObject footstepSource;                // Reference to GameObjects which can be used to play audio from, needs to be assigned in the Inspector
         public GameObject voiceSource;
+        public CharacterAudioData ellenAudio;
 
 
         protected AnimatorStateInfo m_CurrentStateInfo;    // Information about the base layer of the animator cached.
@@ -132,6 +133,7 @@ namespace Gamekit3D
             m_Input = GetComponent<PlayerInput>();
             m_Animator = GetComponent<Animator>();
             m_CharCtrl = GetComponent<CharacterController>();
+            ellenAudio = GetComponent<CharacterAudioDataHolder>().ellenAudioData;
 
             meleeWeapon.SetOwner(gameObject);
 
@@ -639,7 +641,7 @@ namespace Gamekit3D
             CameraShake.Shake(CameraShake.k_PlayerHitShakeAmount, CameraShake.k_PlayerHitShakeTime);
 
             // Play an audio clip of being hurt.
-            
+            ellenAudio.TakeDamagePlay(gameObject);
         }
 
         // Called by OnReceiveMessage and by DeathVolumes in the scene.
