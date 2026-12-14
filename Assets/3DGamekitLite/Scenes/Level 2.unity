@@ -811,7 +811,7 @@ RenderTexture:
   m_TextureSettings:
     serializedVersion: 2
     m_FilterMode: 1
-    m_Aniso: 1
+    m_Aniso: 0
     m_MipBias: 0
     m_WrapU: 1
     m_WrapV: 1
@@ -204334,6 +204334,74 @@ Transform:
   m_Children: []
   m_Father: {fileID: 380173632}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &858868970
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -17.21502
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 23.24276
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1359246369553299092, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6222679031926378727, guid: 6c010460d4f2e25419a1f2805377681b,
+        type: 3}
+      propertyPath: m_Name
+      value: AmbianceManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6c010460d4f2e25419a1f2805377681b, type: 3}
 --- !u!1 &870253755
 GameObject:
   m_ObjectHideFlags: 0
@@ -707888,6 +707956,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1016837053}
+  - {fileID: 858868970}
   - {fileID: 881030946}
   - {fileID: 157977517}
   - {fileID: 422447046}
