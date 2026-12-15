@@ -46,6 +46,27 @@ public class CharacterAudioData : ScriptableObject
         {
             Debug.Log("Footstep on: " + hit.collider.tag);
             Debug.DrawRay(footObj.transform.position, Vector3.down*1, Color.green, 1f);
+
+            EventInstance eventInstance = RuntimeManager.CreateInstance(footstepAudio);
+            RuntimeManager.AttachInstanceToGameObject(eventInstance, footObj);
+            switch (hit.collider.tag)
+            {
+                case "Grass":
+                    eventInstance.setParameterByName("Surface", 0f);
+                    break;
+                case "Dirt":
+                    eventInstance.setParameterByName("Surface", 1f);
+                    break;
+                case "Metal":
+                    eventInstance.setParameterByName("Surface", 2f);
+                    break;
+                default:
+                    eventInstance.setParameterByName("Surface", 0f);
+                    break;
+            }
+
+            eventInstance.start();
+            eventInstance.release();
         }
         else
         {
