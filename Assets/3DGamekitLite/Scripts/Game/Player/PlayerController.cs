@@ -417,7 +417,7 @@ namespace Gamekit3D
 
             if (m_IsGrounded && !m_PreviouslyGrounded)
             {
-
+                Debug.Log("Some State???");
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
@@ -527,6 +527,7 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(throwing != 0);
             m_InAttack = true;
+            ellenAudio.MeleeAttackPlay();
         }
 
         // This is called by an animation event when Ellen finishes swinging her staff.
@@ -534,6 +535,11 @@ namespace Gamekit3D
         {
             meleeWeapon.EndAttack();
             m_InAttack = false;
+        }
+
+        public void FootstepPlay()
+        {
+            
         }
 
         // This is called by Checkpoints to make sure Ellen respawns correctly.

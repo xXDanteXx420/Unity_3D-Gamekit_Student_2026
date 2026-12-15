@@ -1,4 +1,6 @@
 using UnityEngine;
+using FMOD.Studio;
+using FMODUnity;
 
 public class CharacterAudioDataHolder : MonoBehaviour
 {
@@ -15,4 +17,5 @@ public class CharacterAudioDataHolder : MonoBehaviour
     {
         
     }
+    
 }

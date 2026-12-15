@@ -5,14 +5,22 @@ using FMODUnity;
 [CreateAssetMenu(fileName = "CharacterAudioData", menuName = "Scriptable Objects/CharacterAudioData")]
 public class CharacterAudioData : ScriptableObject
 {
-    [SerializeField]
-    private EventReference attackMeleeAudio, takeDamageAudio, jumpAudio, landAudio, respawnAudio;
+    [Header("Movement sounds")] public EventReference footstepAudio;
+    public EventReference jumpAudio;
+    public EventReference landAudio;
 
-    [SerializeField] private EventInstance footstepAudio;
+    [Header("Attack sounds")] 
+    public EventReference attackMeleeAudio;
+    public EventReference attackRangedAudio;
 
-    public void AttackMeleePlay()
+    [Header("Damage & Respawn sounds")] 
+    public EventReference takeDamageAudio;
+    public EventReference respawnAudio;
+
+    public void MeleeAttackPlay()
     {
-        RuntimeManager.PlayOneShot(attackMeleeAudio);
+        Debug.Log("Play Melee!");
+        
     }
     
     public void TakeDamagePlay(GameObject gameObject)
