@@ -17,9 +17,20 @@ public class CharacterAudioData : ScriptableObject
     public EventReference takeDamageAudio;
     public EventReference respawnAudio;
 
-    public void MeleeAttackPlay()
+    private EventInstance meleeInstance;
+
+    public void MeleeAttackPlay(int comboValue, GameObject meleeObj)
     {
-        Debug.Log("Play Melee!");
+        meleeInstance = RuntimeManager.CreateInstance(attackMeleeAudio);
+        RuntimeManager.AttachInstanceToGameObject(meleeInstance, meleeObj);
+
+        meleeInstance.setParameterByName("ComboValue", comboValue);
+
+        meleeInstance.start();
+
+        meleeInstance.release();
+        meleeInstance.clearHandle();
+        //Debug.Log("Play Melee Combo: " + comboValue);
         
     }
     
@@ -28,9 +39,19 @@ public class CharacterAudioData : ScriptableObject
         RuntimeManager.PlayOneShotAttached(takeDamageAudio, gameObject);
     }
     
-    public void FootstepPlay(GameObject footObj, string tag)
+    public void FootstepAudioPlay(GameObject footObj)
     {
-        
+        RaycastHit hit;
+        if (Physics.Raycast(footObj.transform.position, Vector3.down, out hit, 1f))
+        {
+            Debug.Log("Footstep on: " + hit.collider.tag);
+            Debug.DrawRay(footObj.transform.position, Vector3.down*1, Color.green, 1f);
+        }
+        else
+        {
+            Debug.Log("No hit...");
+            Debug.DrawRay(footObj.transform.position, Vector3.down*1, Color.red, 5f);
+        }
     }
     
     public void JumpPlay()

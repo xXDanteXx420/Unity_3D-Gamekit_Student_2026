@@ -527,7 +527,7 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(throwing != 0);
             m_InAttack = true;
-            ellenAudio.MeleeAttackPlay();
+            ellenAudio.MeleeAttackPlay(throwing, meleeWeapon.attackAudio);
         }
 
         // This is called by an animation event when Ellen finishes swinging her staff.
@@ -539,7 +539,7 @@ namespace Gamekit3D
 
         public void FootstepPlay()
         {
-            
+            ellenAudio.FootstepAudioPlay(footstepSource);
         }
 
         // This is called by Checkpoints to make sure Ellen respawns correctly.
