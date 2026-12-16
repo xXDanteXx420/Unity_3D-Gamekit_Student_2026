@@ -30,4 +30,27 @@ public class EnemyAudio : MonoBehaviour
         punchInstance.release();
         punchInstance.clearHandle();
     }
+
+    public void FootstepPlay(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(enemyAudioData.granadierWalkAudio, objectTransform.position);
+    }
+
+    /*public void FootStepPlay(GameObject footObj)
+    {
+        RaycastHit hit;
+        if (Physics.Raycast(footObj.transform.position, Vector3.down, out hit, 1f))
+        {
+            EventInstance eventInstance = RuntimeManager.CreateInstance(enemyAudioData.granadierWalkAudio);
+            RuntimeManager.AttachInstanceToGameObject(eventInstance, footObj);
+            
+            eventInstance.start();
+            eventInstance.release();
+        }
+        else
+        {
+            Debug.Log("No hit...");
+            Debug.DrawRay(footObj.transform.position, Vector3.down*1, Color.red, 5f);
+        }
+    }*/
 }

@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAudioData
   granadierWalkAudio:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 578963402
+      Data2: 1090260730
+      Data3: 787364257
+      Data4: 2054044523
+    Path: event:/Boss/Boss_Walk
   spitchompWalkAudio:
     Guid:
       Data1: 0

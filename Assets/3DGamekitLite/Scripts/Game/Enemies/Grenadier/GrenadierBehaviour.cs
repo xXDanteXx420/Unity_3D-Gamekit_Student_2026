@@ -165,7 +165,7 @@ namespace Gamekit3D
 
         public void PlayStep()
         {
-
+            enemyAudioData.FootstepPlay(footstepSource.transform);
         }
 
         public void Shoot()
