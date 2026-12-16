@@ -1986,6 +1986,7 @@ GameObject:
   - component: {fileID: 65583866204139870}
   - component: {fileID: 114262391854553980}
   - component: {fileID: 54840076793666620}
+  - component: {fileID: 3363160723437817664}
   m_Layer: 23
   m_Name: Spitter
   m_TagString: Untagged
@@ -2204,6 +2205,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &3363160723437817664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1500461124768838}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d83f4e2dfc9c75b408825f672d59b657, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAudioDataHolder
+  enemyAudio: {fileID: 11400000, guid: ea4650082c377eb43ab7430cb1072b68, type: 2}
 --- !u!1 &1528829956455804
 GameObject:
   m_ObjectHideFlags: 0
