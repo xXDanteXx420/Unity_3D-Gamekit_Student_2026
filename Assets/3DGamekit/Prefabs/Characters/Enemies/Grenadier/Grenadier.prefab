@@ -39740,7 +39740,7 @@ Transform:
   m_GameObject: {fileID: 1390949282432898}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.08, z: 0}
   m_LocalScale: {x: 1.0000002, y: 1, z: 1.0000002}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -89622,7 +89622,7 @@ Transform:
   m_GameObject: {fileID: 1828177177155854}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0, y: 1.58, z: 1.19}
+  m_LocalPosition: {x: 0, y: 1.58, z: 1.19}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -94819,7 +94819,7 @@ MonoBehaviour:
   footstepSource: {fileID: 1390949282432898}
   throwSource: {fileID: 1508363935033042}
   punchSource: {fileID: 1828177177155854}
-  enemyAudioData: {fileID: 0}
+  enemyAudioData: {fileID: 4833315414718147176}
 --- !u!195 &195657170040882262
 NavMeshAgent:
   m_ObjectHideFlags: 0

@@ -20,10 +20,10 @@ public class EnemyAudio : MonoBehaviour
         
     }
 
-    public void PunchAttackPlay(GameObject meleeObj)
+    public void PunchAttackPlay(GameObject punchObj)
     {
         punchInstance = RuntimeManager.CreateInstance(enemyAudioData.punchAudio);
-        RuntimeManager.AttachInstanceToGameObject(punchInstance, meleeObj);
+        RuntimeManager.AttachInstanceToGameObject(punchInstance, punchObj);
 
         punchInstance.start();
         
