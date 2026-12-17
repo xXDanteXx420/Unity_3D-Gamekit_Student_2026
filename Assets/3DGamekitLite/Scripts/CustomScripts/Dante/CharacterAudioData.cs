@@ -75,14 +75,14 @@ public class CharacterAudioData : ScriptableObject
         }
     }
     
-    public void JumpPlay()
+    public void JumpPlay(GameObject gameObject)
     {
-        RuntimeManager.PlayOneShot(jumpAudio);
+        RuntimeManager.PlayOneShotAttached(jumpAudio, gameObject);
     }
     
-    public void LandPlay()
+    public void LandPlay(GameObject gameObject)
     {
-        RuntimeManager.PlayOneShot(landAudio);
+        RuntimeManager.PlayOneShotAttached(landAudio, gameObject);
     }
     
     public void RespawnPlay()
