@@ -433,7 +433,8 @@ namespace Gamekit3D
 
             if (m_CurrentStateInfo.shortNameHash == m_HashEllenDeath && m_PreviousCurrentStateInfo.shortNameHash != m_HashEllenDeath)
             {
-
+                Debug.Log("GG noob you're dead");
+                ellenAudio.DeathPlay(gameObject);
             }
 
             if (m_CurrentStateInfo.shortNameHash == m_HashEllenCombo1 && m_PreviousCurrentStateInfo.shortNameHash != m_HashEllenCombo1 ||

@@ -15,6 +15,8 @@ public class CharacterAudioData : ScriptableObject
 
     [Header("Damage & Respawn sounds")] 
     public EventReference takeDamageAudio;
+
+    public EventReference ellenDeathAudio;
     public EventReference respawnAudio;
 
     private EventInstance meleeInstance;
@@ -83,6 +85,11 @@ public class CharacterAudioData : ScriptableObject
     public void LandPlay(GameObject gameObject)
     {
         RuntimeManager.PlayOneShotAttached(landAudio, gameObject);
+    }
+    
+    public void DeathPlay(GameObject gameObject)
+    {
+        RuntimeManager.PlayOneShotAttached(ellenDeathAudio, gameObject);
     }
     
     public void RespawnPlay()
