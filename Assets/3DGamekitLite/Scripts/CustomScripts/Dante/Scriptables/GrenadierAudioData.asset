@@ -35,18 +35,25 @@ MonoBehaviour:
     Path: event:/Boss/Boss_Punch
   grenadeAudio:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -194419890
+      Data2: 1286155274
+      Data3: -647704702
+      Data4: 2117257922
+    Path: event:/Boss/Boss_Grenade
   lightningAudio:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1947402108
+      Data2: 1130266737
+      Data3: 1468816055
+      Data4: 289124272
+    Path: event:/Boss/Boss_Lightning
+  explosionAudio:
+    Guid:
+      Data1: 26249383
+      Data2: 1246727287
+      Data3: -1062808145
+      Data4: -916577768
+    Path: event:/Boss/New Event
   grenadierDeathAudio:
     Guid:
       Data1: 0

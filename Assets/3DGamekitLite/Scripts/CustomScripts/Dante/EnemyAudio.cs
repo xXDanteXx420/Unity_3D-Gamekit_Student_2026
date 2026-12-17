@@ -7,6 +7,8 @@ public class EnemyAudio : MonoBehaviour
     public EnemyAudioData enemyAudioData;
     
     private EventInstance punchInstance;
+
+    private EventInstance explosionInstance; 
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -31,9 +33,31 @@ public class EnemyAudio : MonoBehaviour
         punchInstance.clearHandle();
     }
 
+    public void ExplosionPlay(GameObject explosionObj)
+    {
+        explosionInstance = RuntimeManager.CreateInstance(enemyAudioData.explosionAudio);
+        RuntimeManager.AttachInstanceToGameObject(explosionInstance, explosionObj);
+
+        explosionInstance.start();
+
+        explosionInstance.release();
+        explosionInstance.clearHandle();
+        
+    }
+
     public void FootstepPlay(Transform objectTransform)
     {
         RuntimeManager.PlayOneShot(enemyAudioData.granadierWalkAudio, objectTransform.position);
+    }
+    
+    public void ShootPlay(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(enemyAudioData.grenadeAudio, objectTransform.position);
+    }
+    
+    public void ShieldUpPlay(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(enemyAudioData.lightningAudio, objectTransform.position);
     }
 
     /*public void FootStepPlay(GameObject footObj)

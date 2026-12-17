@@ -145,6 +145,8 @@ namespace Gamekit3D
             shield.SetActive(true);
             m_ShieldActivationTime = 3.0f;
             m_Damageable.SetColliderState(false);
+            //Debug.Log("Shields up");
+            enemyAudioData.ShieldUpPlay(enemyAudioData.transform);
         }
 
         public void DeactivateShield()
@@ -177,6 +179,8 @@ namespace Gamekit3D
             Vector3 target = transform.position + (toTarget - toTarget * 0.3f);
 
             grenadeLauncher.Attack(target);
+            Debug.Log("grenade attack");
+            enemyAudioData.ShootPlay(throwSource.transform);
         }
 
         public OrientationState OrientTowardTarget()

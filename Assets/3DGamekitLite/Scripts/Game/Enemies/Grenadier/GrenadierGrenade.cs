@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using FMODUnity;
 using UnityEngine;
 
 namespace Gamekit3D
@@ -25,6 +26,7 @@ namespace Gamekit3D
 
         public GameObject explosionObject;
         public GameObject bounceObject;
+        public EnemyAudio enemyAudio;
 
         protected float m_SinceFired;
 
@@ -81,6 +83,8 @@ namespace Gamekit3D
             if (explosionTimer > 0 && m_SinceFired > explosionTimer)
             {
                 Explosion();
+                Debug.Log("explode kaboom");
+                
             }
         }
 
@@ -90,6 +94,7 @@ namespace Gamekit3D
             {
                 explosionObject.transform.SetParent(null);
                 //explosionPlayer.PlayRandomClip();
+                enemyAudio.ExplosionPlay(gameObject);
             }
 
             int count = Physics.OverlapSphereNonAlloc(transform.position, explosionRadius, m_ExplosionHitCache,
